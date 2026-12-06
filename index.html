@@ -8,6 +8,105 @@
 :root{--bg:#f5f3ef;--paper:#fff;--ink:#242722;--muted:#858980;--line:#e9e8e2;--green:#536b59;--green2:#e9efe9;--red:#bd685b;--red2:#f8ece9;--gold:#b28a4a;--shadow:0 8px 28px #292d2510}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}.shell{max-width:1440px;margin:auto;display:grid;grid-template-columns:240px 1fr;min-height:100vh}.side{background:#29362e;color:#f7f7f2;padding:28px 18px;display:flex;flex-direction:column;gap:24px}.brand{font-family:Georgia,serif;font-size:22px;letter-spacing:.3px;padding:0 10px}.brand small{display:block;font:11px sans-serif;color:#aeb9ae;letter-spacing:2px;margin-top:5px}.nav{display:grid;gap:6px}.nav button{border:0;background:transparent;color:#d5ddd4;text-align:left;padding:12px 13px;border-radius:10px}.nav button.active,.nav button:hover{background:#405246;color:white}.side-note{margin-top:auto;color:#aeb9ae;font-size:12px;padding:10px}.main{padding:30px clamp(18px,4vw,54px) 60px;min-width:0}.top{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:28px}.eyebrow{font-size:11px;color:var(--muted);letter-spacing:1.6px;text-transform:uppercase}.title{font:34px/1.2 Georgia,serif;margin:4px 0}.sub{color:var(--muted);font-size:13px}.top-actions{display:flex;gap:9px;align-items:center}.month{padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:white}.btn{border:0;background:var(--green);color:white;padding:10px 15px;border-radius:10px;font-weight:600}.btn.secondary{background:white;color:var(--ink);border:1px solid var(--line)}.btn.danger{background:var(--red)}.btn.small{padding:7px 10px;font-size:12px}.grid{display:grid;gap:15px}.stats{grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:18px}.card{background:var(--paper);border:1px solid var(--line);border-radius:15px;padding:19px;box-shadow:var(--shadow);min-width:0}.stat-label{font-size:12px;color:var(--muted)}.stat-value{font:27px Georgia,serif;margin:7px 0 3px;overflow-wrap:anywhere}.positive{color:var(--green)}.negative{color:var(--red)}.muted{color:var(--muted)}.two{grid-template-columns:1.2fr .8fr}.three{grid-template-columns:repeat(3,minmax(0,1fr))}.section-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 14px}.section-head h2{font:21px Georgia,serif;margin:0}.section-head p{margin:3px 0 0;color:var(--muted);font-size:12px}.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:13px}th{text-align:left;color:var(--muted);font-weight:500;font-size:11px;letter-spacing:.4px;padding:10px 8px;border-bottom:1px solid var(--line)}td{padding:12px 8px;border-bottom:1px solid #f0efe9}tr:last-child td{border-bottom:0}.pill{display:inline-block;padding:4px 8px;border-radius:30px;background:#f0f1ed;color:#62695f;font-size:11px}.pill.income{background:var(--green2);color:var(--green)}.pill.expense{background:var(--red2);color:var(--red)}.pill.planned{background:#f6f0e4;color:#96733c}.account-list{display:grid;gap:10px}.account-row{display:flex;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid var(--line)}.account-row:last-child{border:0}.account-icon{width:38px;height:38px;border-radius:12px;background:var(--green2);display:grid;place-items:center;color:var(--green);font-weight:700}.account-meta{flex:1;min-width:0}.account-meta b{display:block;font-size:13px}.account-meta small{color:var(--muted)}.account-balance{font-weight:650;font-variant-numeric:tabular-nums}.account-link{border:0;background:transparent;padding:0;color:var(--green);font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer}.bar{height:7px;background:#eeeee9;border-radius:10px;overflow:hidden;margin-top:9px}.bar i{display:block;height:100%;background:var(--green);border-radius:10px}.view{display:none}.view.active{display:block}.empty{text-align:center;padding:30px 10px;color:var(--muted);font-size:13px}.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.field{display:grid;gap:5px}.field.full{grid-column:1/-1}.field label{font-size:12px;color:#666d63}.field input,.field select,.field textarea{width:100%;border:1px solid var(--line);border-radius:9px;padding:10px 11px;background:#fff;color:var(--ink);outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:#829787;box-shadow:0 0 0 3px #536b5915}.field textarea{min-height:75px;resize:vertical}.modal{position:fixed;inset:0;background:#20272070;display:none;align-items:center;justify-content:center;padding:16px;z-index:10}.modal.open{display:flex}.dialog{background:white;border-radius:17px;padding:23px;width:min(600px,100%);max-height:90vh;overflow:auto;box-shadow:0 20px 80px #0003}.dialog-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:17px}.dialog-head h2{font:24px Georgia,serif;margin:0}.close{border:0;background:#f3f3ef;border-radius:50%;width:32px;height:32px}.dialog-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:18px}.notice{background:#f4f1e9;border:1px solid #e9e0ce;padding:13px 15px;border-radius:12px;font-size:12px;color:#766342;margin-bottom:17px}.login{min-height:100vh;display:grid;place-items:center;padding:20px}.login-card{width:min(440px,100%);background:white;padding:30px;border-radius:18px;box-shadow:var(--shadow)}.login-card h1{font:30px Georgia,serif;margin:0 0 5px}.login-card p{color:var(--muted);font-size:13px;margin:0 0 20px}.login-card .field{margin:12px 0}.hidden{display:none!important}.toast{position:fixed;bottom:22px;right:22px;background:#29362e;color:white;padding:12px 16px;border-radius:10px;z-index:20;box-shadow:var(--shadow);font-size:13px}.goal-card{display:flex;flex-direction:column;gap:7px}.goal-top{display:flex;justify-content:space-between;gap:10px}.goal-top b{font-size:14px}.goal-numbers{font:20px Georgia,serif}.mobile-nav{display:none}.footer-note{font-size:11px;color:var(--muted);margin-top:18px}
 @media(max-width:950px){.shell{grid-template-columns:190px 1fr}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:1fr}}
 @media(max-width:650px){.shell{display:block;padding-bottom:70px}.side{display:none}.main{padding:22px 15px 35px}.top{align-items:flex-start;flex-direction:column}.top-actions{width:100%}.month{flex:1}.title{font-size:29px}.stats{gap:9px}.card{padding:15px}.stat-value{font-size:23px}.three{grid-template-columns:1fr}.mobile-nav{display:flex;position:fixed;bottom:0;left:0;right:0;background:#29362e;z-index:8;justify-content:space-around;padding:7px 3px calc(7px + env(safe-area-inset-bottom));box-shadow:0 -5px 20px #0002}.mobile-nav button{background:none;border:0;color:#d5ddd4;font-size:10px;display:grid;justify-items:center;gap:2px;padding:5px}.mobile-nav button.active{color:white}.mobile-nav span{font-size:18px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.section-head{align-items:flex-start}.top-actions .btn{padding:9px 11px}}
+
+/* Mobile-first usability refinements */
+@media(max-width:650px){
+  body{font-size:16px;-webkit-text-size-adjust:100%}
+  .main{padding:16px 12px 28px}
+  .top{gap:12px;margin-bottom:18px}
+  .title{font-size:27px}
+  .sub{font-size:13px;line-height:1.5}
+  .top-actions{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+  .month{min-width:0;width:100%;font-size:16px;min-height:44px}
+  .top-actions .btn{min-height:44px;padding:10px 13px;font-size:14px}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+  .stats .card{padding:13px 12px;border-radius:13px}
+  .stat-label{font-size:12px}
+  .stat-value{font-size:21px;line-height:1.25;overflow-wrap:anywhere}
+  .two,.three{grid-template-columns:1fr}
+  .card{padding:14px;border-radius:14px}
+  .section-head{gap:10px;align-items:center}
+  .section-head h2{font-size:19px}
+  .section-head p{font-size:12px}
+  .section-head>.btn{flex:0 0 auto;min-height:42px;padding:9px 12px}
+  .account-list{gap:8px}
+  .account-row{background:#fff;border:1px solid var(--line);border-radius:13px;padding:12px;gap:10px;box-shadow:0 3px 12px #292d2508}
+  .account-row:last-child{border:1px solid var(--line)}
+  .account-icon{width:40px;height:40px;flex:0 0 40px}
+  .account-meta b{font-size:14px}
+  .account-meta small{display:block;font-size:11px;line-height:1.4}
+  .account-balance{font-size:14px;white-space:nowrap}
+  .goal-card{gap:9px}
+  .goal-numbers{font-size:19px}
+  .table-wrap{overflow:visible}
+  .table-wrap table{display:block;width:100%;white-space:normal;font-size:14px}
+  .table-wrap thead{display:none}
+  .table-wrap tbody{display:grid;gap:10px}
+  .table-wrap tbody tr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:9px 12px;padding:13px;background:#fff;border:1px solid var(--line);border-radius:13px;box-shadow:0 3px 12px #292d2508}
+  .table-wrap tbody td{display:flex;flex-direction:column;gap:3px;min-width:0;padding:0;border:0;text-align:left!important;white-space:normal;overflow-wrap:anywhere;font-size:13px}
+  .table-wrap tbody td:before{font-size:10px;color:var(--muted);letter-spacing:.3px}
+  #transactionsTable tbody td:nth-child(1):before{content:"日期"}
+  #transactionsTable tbody td:nth-child(2):before{content:"項目／分類"}
+  #transactionsTable tbody td:nth-child(3):before{content:"類型"}
+  #transactionsTable tbody td:nth-child(4):before{content:"帳戶"}
+  #transactionsTable tbody td:nth-child(5):before{content:"備註／提醒"}
+  #transactionsTable tbody td:nth-child(6):before{content:"金額"}
+  #transactionsTable tbody td:nth-child(7):before{content:"操作"}
+  #accountsTable tbody td:nth-child(1):before{content:"功能帳戶"}
+  #accountsTable tbody td:nth-child(2):before{content:"帳戶形式"}
+  #accountsTable tbody td:nth-child(3):before{content:"銀行／實際帳戶"}
+  #accountsTable tbody td:nth-child(4):before{content:"用途補充"}
+  #accountsTable tbody td:nth-child(5):before{content:"初始餘額"}
+  #accountsTable tbody td:nth-child(6):before{content:"目前餘額"}
+  #accountsTable tbody td:nth-child(7):before{content:"操作"}
+  #budgetsTable tbody td:nth-child(1):before{content:"月份"}
+  #budgetsTable tbody td:nth-child(2):before{content:"分類"}
+  #budgetsTable tbody td:nth-child(3):before{content:"預算"}
+  #budgetsTable tbody td:nth-child(4):before{content:"實際支出"}
+  #budgetsTable tbody td:nth-child(5):before{content:"剩餘預算"}
+  #budgetsTable tbody td:nth-child(6):before{content:"操作"}
+  #accountDetailTable tbody td:nth-child(1):before{content:"日期"}
+  #accountDetailTable tbody td:nth-child(2):before{content:"項目／分類"}
+  #accountDetailTable tbody td:nth-child(3):before{content:"類型"}
+  #accountDetailTable tbody td:nth-child(4):before{content:"狀態"}
+  #accountDetailTable tbody td:nth-child(5):before{content:"備註／提醒"}
+  #accountDetailTable tbody td:nth-child(6):before{content:"金額變動"}
+  .table-wrap tbody td:last-child{grid-column:1/-1;display:flex;flex-direction:row;align-items:center;flex-wrap:wrap;gap:7px;padding-top:8px;border-top:1px solid #f0efe9}
+  .table-wrap tbody td:last-child:before{width:100%}
+  .table-wrap .btn.small{min-height:38px;padding:8px 12px;font-size:13px}
+  #accountDetailStats{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px!important}
+  #accountDetailStats .card{padding:11px}
+  #accountDetailStats .stat-value{font-size:17px!important}
+  .form-grid{grid-template-columns:1fr;gap:13px}
+  .field{gap:6px}
+  .field label{font-size:13px}
+  .field input,.field select,.field textarea{min-height:48px;padding:12px;font-size:16px;border-radius:11px}
+  .field textarea{min-height:88px}
+  .modal{align-items:flex-end;padding:0}
+  .dialog{width:100%;max-width:none;max-height:92dvh;border-radius:20px 20px 0 0;padding:18px 16px calc(18px + env(safe-area-inset-bottom));overflow-y:auto}
+  .dialog-head{position:sticky;top:-18px;background:#fff;z-index:2;padding:5px 0 12px;margin-bottom:12px}
+  .dialog-head h2{font-size:22px}
+  .close{width:42px;height:42px;font-size:22px}
+  .dialog-actions{position:sticky;bottom:calc(-18px - env(safe-area-inset-bottom));background:#fff;padding:12px 0 calc(4px + env(safe-area-inset-bottom));margin:14px -2px 0;gap:9px}
+  .dialog-actions .btn{flex:1;min-height:48px;font-size:15px}
+  .mobile-nav{padding:8px 4px calc(8px + env(safe-area-inset-bottom));min-height:62px}
+  .mobile-nav button{flex:1;min-height:46px;font-size:11px;gap:3px}
+  .mobile-nav span{font-size:20px}
+  .demo-banner{display:flex;flex-direction:column;align-items:stretch;gap:10px;padding:12px;font-size:12px}
+  .demo-actions{display:grid;grid-template-columns:1fr 1fr}
+  .demo-actions .btn{min-height:40px}
+  .footer-note{font-size:12px;line-height:1.6;padding-bottom:8px}
+  .toast{left:12px;right:12px;bottom:calc(74px + env(safe-area-inset-bottom));text-align:center}
+  .login{padding:14px}
+  .login-card{padding:23px 19px}
+}
+@media(max-width:380px){
+  .main{padding-left:10px;padding-right:10px}
+  .account-balance{font-size:12px}
+  .table-wrap tbody tr{gap:8px 9px;padding:11px}
+  .stat-value{font-size:19px}
+}
+
 </style></head>
 <body>
 <div id="login" class="login"><div class="login-card"><div class="eyebrow">PERSONAL FINANCE MANAGER</div><h1>我的財務管理室</h1><p>登入後即可在不同裝置同步你的財務資料。</p><div class="notice">首次使用請先註冊帳號。你的資料會依登入帳號隔離保存。</div><div class="field"><label>Email</label><input id="authEmail" type="email" placeholder="name@example.com" autocomplete="email"></div><div class="field"><label>密碼</label><input id="authPassword" type="password" placeholder="至少 6 個字元" autocomplete="current-password"></div><button class="btn" style="width:100%;margin-top:8px" id="signIn">登入</button><button class="btn secondary" style="width:100%;margin-top:9px" id="signUp">建立新帳號</button><a class="btn secondary" href="./demo.html" style="display:block;text-align:center;text-decoration:none;width:100%;margin-top:9px">試用 Demo（免註冊）</a><div id="authMsg" class="footer-note"></div></div></div>
