@@ -110,6 +110,22 @@
   .stat-value{font-size:19px}
 }
 
+
+/* Align account names with their mobile field label */
+@media(max-width:650px){
+  #accountsTable tbody td:first-child{align-items:flex-start}
+  #accountsTable tbody td:first-child .account-link{
+    display:block;
+    align-self:flex-start;
+    margin:0;
+    padding:0;
+    text-align:left;
+    text-indent:0;
+    transform:none;
+    line-height:1.5;
+  }
+}
+
 </style></head>
 <body>
 <div id="login" class="login"><div class="login-card"><div class="eyebrow">PERSONAL FINANCE MANAGER</div><h1>我的財務管理室</h1><p>登入後即可在不同裝置同步你的財務資料。</p><div class="notice">首次使用請先註冊帳號。你的資料會依登入帳號隔離保存。</div><div class="field"><label>Email</label><input id="authEmail" type="email" placeholder="name@example.com" autocomplete="email"></div><div class="field"><label>密碼</label><input id="authPassword" type="password" placeholder="至少 6 個字元" autocomplete="current-password"></div><button class="btn" style="width:100%;margin-top:8px" id="signIn">登入</button><button class="btn secondary" style="width:100%;margin-top:9px" id="signUp">建立新帳號</button><div id="authMsg" class="footer-note"></div></div></div>
