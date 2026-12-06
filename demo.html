@@ -64,12 +64,12 @@ function showAccountDetail(id){
   const sign=t.type==='income'||incoming?'+':t.type==='expense'||t.type==='transfer'?'-':'';
   return '<tr><td>'+esc(t.date||'—')+'</td><td><b>'+esc(t.title)+'</b><br><small class="muted">'+esc(t.category||'未分類')+'</small></td><td>'+label+'</td><td><span class="pill '+(t.status==='planned'?'planned':t.type==='income'?'income':t.type==='expense'?'expense':'')+'">'+(t.status==='planned'?'預計':'已完成')+'</span></td><td>'+esc(t.note||'—')+(t.reminder?'<br><span class="negative">提醒：'+esc(t.reminder)+'</span>':'')+'</td><td style="text-align:right" class="'+(sign==='+'?'positive':sign==='-'?'negative':'')+'">'+sign+money(t.amount)+'</td></tr>';
  }).join('')+'</tbody></table>':'<div class="empty">這個帳戶目前還沒有交易紀錄。</div>';
- $('accountsTable').parentElement.parentElement.classList.add('hidden');
+ $('accountsTable').parentElement.classList.add('hidden');
  $('accountDetail').classList.remove('hidden');
 }
 function hideAccountDetail(){
  $('accountDetail').classList.add('hidden');
- $('accountsTable').parentElement.parentElement.classList.remove('hidden');
+ $('accountsTable').parentElement.classList.remove('hidden');
 }
 function renderBudgets(){const rows=data.budgets.filter(b=>b.month===month());$('budgetsTable').innerHTML=rows.length?`<table><thead><tr><th>月份</th><th>分類</th><th>預算</th><th>實際支出</th><th>剩餘預算</th><th></th></tr></thead><tbody>${rows.map(b=>{const spent=data.transactions.filter(t=>t.status==='actual'&&t.type==='expense'&&t.date?.startsWith(b.month)&&t.category===b.category).reduce((s,t)=>s+Number(t.amount),0);return `<tr><td>${esc(b.month)}</td><td><b>${esc(b.category)}</b></td><td>${money(b.amount)}</td><td>${money(spent)}</td><td class="${Number(b.amount)-spent<0?'negative':'positive'}">${money(Number(b.amount)-spent)}</td><td><button class="btn secondary small" data-edit-budget="${b.id}">編輯</button> <button class="btn secondary small" data-delete="budgets" data-id="${b.id}">刪除</button></td></tr>`}).join('')}</tbody></table>`:'<div class="empty">這個月份尚未設定預算。</div>'}
 function renderGoals(){$('goalsGrid').innerHTML=data.goals.length?data.goals.map(g=>`<div class="card goal-card">${goalHTML(g)}<div style="margin-top:auto;text-align:right"><button class="btn secondary small" data-edit-goal="${g.id}">編輯</button> <button class="btn secondary small" data-delete="goals" data-id="${g.id}">刪除</button></div></div>`).join(''):'<div class="card empty" style="grid-column:1/-1">還沒有設定目標。可以從旅遊、進修、緊急預備金或想購買的物品開始。</div>'}
